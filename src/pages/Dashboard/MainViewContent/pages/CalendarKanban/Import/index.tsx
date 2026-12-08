@@ -247,7 +247,12 @@ const KanbanImport: React.FC<KanbanImportProps> = ({ onClose, onImported, defaul
 
     try {
       const response = await api.get<IStageResponse[]>('/KanbanEtapa/Listar', {
-        params: { token, kanbanId },
+        params: {
+          token,
+          kanbanId,
+          apiKey: localStorage.getItem('@GoJur:apiKey'),
+          companyId: localStorage.getItem('@GoJur:companyId'),
+        },
       });
 
       const list: IOption[] = response.data

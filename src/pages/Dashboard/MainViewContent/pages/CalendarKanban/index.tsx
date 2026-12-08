@@ -328,7 +328,9 @@ export default function AgendaKanban() {
       var response = await api.get('/KanbanEtapa/Listar', {
         params: {
           token,
-          kanbanId
+          kanbanId,
+          apiKey: localStorage.getItem('@GoJur:apiKey'),
+          companyId: localStorage.getItem('@GoJur:companyId')
         }
       })
 

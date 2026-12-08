@@ -620,7 +620,9 @@ const CreateAppointment: React.FC<ModalProps> = ({ isClosed }) => {
           var response = await api.get('/KanbanEtapa/Listar', {
               params:{ 
                 token: userToken,
-                kanbanId
+                kanbanId,
+                apiKey: localStorage.getItem('@GoJur:apiKey'),
+                companyId: localStorage.getItem('@GoJur:companyId')
               }
             })
 

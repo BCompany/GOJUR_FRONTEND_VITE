@@ -25,6 +25,7 @@ const APIDocumentation = () => {
     '/Compromisso/Deletar',
     '/Assunto/ContarPorEmpresa',
     '/Assunto/ListarPorFiltro',
+    '/KanbanEtapa/Listar',
     '/Usuario/ListarUsuariosComToken'
     ];
 
