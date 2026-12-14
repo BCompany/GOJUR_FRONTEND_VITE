@@ -64,6 +64,16 @@ const McpAuthorize: React.FC = () => {
       redirectToClient({ code: response.data.code });
     } catch (err: any) {
       setIsLoading(false);
+
+      if (err.response?.status === 403) {
+        addToast({
+          type: 'error',
+          title: 'Acesso negado',
+          description: err.response.data?.error_description ?? 'Acesso não permitido',
+        });
+        return;
+      }
+
       addToast({
         type: 'error',
         title: 'Falha ao autorizar',

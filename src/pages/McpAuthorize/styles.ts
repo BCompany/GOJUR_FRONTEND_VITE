@@ -26,11 +26,12 @@ export const Card = styled.div`
 
   > h1 {
     color: var(--grey);
-    font-size: 1.5rem;
+    font-size: 1.1rem;
   }
 
   > p {
     text-align: center;
+    font-size: 0.85rem;
   }
 
   .actions {
